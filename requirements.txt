@@ -1,0 +1,7 @@
+flask
+gunicorn
+pandas
+matplotlib
+fpdf
+scikit-learn
+scapy
